@@ -7,8 +7,23 @@ Zeus is a create piece of software, and the concept is so nice.
 
 > orginal readme
 # Status
-I'm no longer involved in this project or decisions of the current contributors as of June 26.
-this repo is now being archived.
+
+> [!IMPORTANT]
+> **This project is archived. The recommended, actively maintained version is
+> [Apache Labs Zeus](https://github.com/abhishekprakash22/zeus).**
+>
+> Apache Labs have picked this work up and are carrying it forward in the same
+> open source spirit that OpenHPSDR Zeus was conceived in and relied upon. If
+> you want a Zeus to run on your radio, go there — that is where the
+> development is happening. We wish them every success with an awesome product.
+>
+> Brian Keating (EI6LF) has assigned his copyright in his own contributions to
+> Apache Labs by deed. Contributions by other authors remain the property of
+> their authors, and the GPL-2.0 licence continues to apply to all of it.
+
+Preserving the open source element of this project, the code will remain here
+for reference.
+
 
 
 # OpenHPSDR Zeus — The King of SDRs
